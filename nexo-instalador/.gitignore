@@ -1,0 +1,16 @@
+/dist/
+/artifacts/
+/inputs/
+/receipts/
+/Dados/
+/.vs/
+bin/
+obj/
+*.exe
+*.dll
+*.pdb
+*.zip
+*.rpf
+*.log
+*.user
+!/distribuicao/NEXO-1.5-Instalador-x64.exe

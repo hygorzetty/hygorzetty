@@ -1,0 +1,33 @@
+1 24 "assets/app.manifest"
+100 ICON "assets/nexo.ico"
+110 RCDATA "assets/tunel.png"
+120 RCDATA "engine/Preparar-NEXO.ps1"
+121 RCDATA "engine/controle.c"
+122 RCDATA "engine/ffi_test.rs.txt"
+123 RCDATA "engine/painel.rs"
+1 VERSIONINFO
+FILEVERSION 1,5,0,0
+PRODUCTVERSION 1,5,0,0
+FILEFLAGSMASK 0x3fL
+FILEFLAGS 0
+FILEOS 0x40004L
+FILETYPE 0x1L
+FILESUBTYPE 0
+BEGIN
+ BLOCK "StringFileInfo"
+ BEGIN
+  BLOCK "041604B0"
+  BEGIN
+   VALUE "FileDescription", "NEXO - Menu e acompanhamento de partidas\0"
+   VALUE "FileVersion", "1.5.0.0\0"
+   VALUE "InternalName", "NEXO\0"
+   VALUE "OriginalFilename", "NEXO.exe\0"
+   VALUE "ProductName", "NEXO\0"
+   VALUE "ProductVersion", "1.5\0"
+  END
+ END
+ BLOCK "VarFileInfo"
+ BEGIN
+  VALUE "Translation", 0x416, 1200
+ END
+END

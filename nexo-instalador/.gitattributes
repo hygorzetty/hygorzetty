@@ -1,0 +1,6 @@
+# Preserve bytes used by the resource compiler, SHA-256 checks and compiler inputs.
+/src/** -text
+/LICENSE -text
+*.png binary
+*.ico binary
+*.exe binary

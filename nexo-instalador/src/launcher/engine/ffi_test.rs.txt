@@ -1,0 +1,22 @@
+    #[test]
+    fn play020_ffi_and_bounds() {
+        let mut ctx = [0u32; 16];
+        let mut distance = 100;
+        for _ in 0..400 {
+            assert_eq!(step(&mut ctx, 25_000, 4_700, 800, 0), 100);
+        }
+        for _ in 0..600 {
+            distance = step(&mut ctx, 25_000, 4_700, 960, 0);
+        }
+        assert_eq!(distance, 60);
+        for _ in 0..300 {
+            assert_eq!(step(&mut ctx, 33_333, 4_700, 780, 1), 60);
+        }
+        for _ in 0..2600 {
+            distance = step(&mut ctx, 33_333, 4_700, 780, 0);
+        }
+        assert_eq!(distance, 100);
+        assert_eq!(step(&mut ctx, 0, 0, 0, 2), 100);
+        assert_eq!(ctx[0], 100);
+        assert_eq!(ctx[11], 0);
+    }
